@@ -23,12 +23,14 @@ function applyTheme(theme) {
 
     if (theme === "dark") {
         themeIcon.textContent = "☀";
+
         themeToggle.setAttribute(
             "aria-label",
             "Switch to light theme"
         );
     } else {
         themeIcon.textContent = "☾";
+
         themeToggle.setAttribute(
             "aria-label",
             "Switch to dark theme"
@@ -94,7 +96,6 @@ navLinks.forEach((link) => {
 });
 
 
-// Close the mobile menu when clicking outside it.
 document.addEventListener("click", (event) => {
     const clickedInsideMenu = navMenu.contains(event.target);
     const clickedMenuButton = menuToggle.contains(event.target);
